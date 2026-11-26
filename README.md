@@ -85,8 +85,7 @@ This is the project journal for CART 470.
 
 ### Journal Entry Week 10
 
-
-
+&emsp;WIP: Discuss list page, accessibility via keyboard controls, database configurations Fetching data to fill array and populating Explore page automatically (Andre), instructions and context menu (Daniel), modified Explore page layout (Will)
 
 
 
